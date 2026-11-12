@@ -399,3 +399,13 @@ Copyright © 2026 skullrex0987-ctrl.
   <a href="SECURITY.md">🛡️ Security</a> ·
   <a href="ROADMAP.md">🗺️ Roadmap</a>
 </p>
+
+---
+
+## Activity Log
+
+| Date | Update |
+|------|--------|
+| 2026-11-12 | docs: Updated README structure, added activity tracking |
+| 2026-09-12 | release: ULTRON v1.6.3 - serve assets over local HTTP |
+| 2026-09-12 | release: ULTRON v1.6.2 - verified voice integration build |
